@@ -1,0 +1,4 @@
+Simulator function completed successfully.
+Processed 24 records.
+Threshold states: 13 ALERT, 11 NORMAL.
+Output: simulated-output.csv

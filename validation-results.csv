@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (24 records),"Process 24 records; ALERT when value > threshold, otherwise NORMAL",Processed 24 records; 13 ALERT and 11 NORMAL,PASS,Evidence: normal-run-evidence.txt and simulated-output.csv
+T02,Missing or empty input,Reject an empty CSV with a clear error,Input CSV is empty or has no header,PASS,Evidence: validation/T02-empty-input-log.txt
+T03,Constraint violation (negative threshold),Reject negative threshold with a clear validation error,Line 2: value and threshold must be non-negative,PASS,Evidence: validation/T03-constraint-log.txt

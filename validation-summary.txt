@@ -1,0 +1,13 @@
+Validation execution summary
+T01: PASS — Normal input (24 records)
+Expected: Process 24 records; ALERT when value > threshold, otherwise NORMAL
+Observed: Processed 24 records; 13 ALERT and 11 NORMAL
+Evidence: Evidence: normal-run-evidence.txt and simulated-output.csv
+T02: PASS — Missing or empty input
+Expected: Reject an empty CSV with a clear error
+Observed: Input CSV is empty or has no header
+Evidence: Evidence: validation/T02-empty-input-log.txt
+T03: PASS — Constraint violation (negative threshold)
+Expected: Reject negative threshold with a clear validation error
+Observed: Line 2: value and threshold must be non-negative
+Evidence: Evidence: validation/T03-constraint-log.txt
