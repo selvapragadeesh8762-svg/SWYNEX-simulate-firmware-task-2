@@ -1,0 +1,3 @@
+Test: negative threshold constraint
+Observed exception: InputValidationError
+Message: Line 2: value and threshold must be non-negative

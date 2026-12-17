@@ -1,0 +1,3 @@
+Test: empty input CSV
+Observed exception: InputValidationError
+Message: Input CSV is empty or has no header
